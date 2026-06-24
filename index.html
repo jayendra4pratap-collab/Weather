@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="header">
+            <div class="weather-logo">
+                <img src="images/cloudy.png">
+                <span>SkyCast</span>
+            </div>
+            <div class="input-container">
+                <span class="icon"><img src="images/loupe.png"></span>
+                <input id="location-input" type="text" placeholder="Search for a location">
+            </div>
+            <div id="setting-btn">
+                <img src="images/settings.png">
+            </div>
+            <div id="setting-menu">
+                <ul>
+                    <li id="celsius">Celcius</li>
+                    <li id="theme">Theme</li>
+                    <li id="location">Location</li>
+                </ul>
+
+            </div>
+        </div>
+        <h1>Weather Now</h1>
+        <div class="curr-info">
+            <div class="animation">
+                <img src="images/cloudy.png" class="animation">
+            </div>
+            <div class="curr-temp-container">
+                <p id="curr-temp">34</p>
+                <p1 id="curr-weather">Mist</p1>
+            </div>
+            <div class="min-temp">
+                <p1>Min</p1>
+                <div id="min-temp-value">36</div>
+            </div>
+            <div class="max-temp">
+                <p1>Max</p1>
+                <div id="max-temp-value">42</div>
+            </div>
+        </div>
+        <div class="curr-detail">
+            <div class="detail-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div>
+                    <div class="heading-detail">Feels Like</div>
+                    <div class="update-detail" id="feels-like">40°</div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div>
+                    <div class="heading-detail">Wind</div>
+                    <div class="update-detail" id="wind">5%</div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div>
+                    <div class="heading-detail">Sunrise</div>
+                    <div class="update-detail" id="sunrise">5%</div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div>
+                    <div class="heading-detail">Sunset</div>
+                    <div class="update-detail" id="sunset">5%</div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div>
+                    <div class="heading-detail">Visibility</div>
+                    <div class="update-detail" id="visibility">5%</div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div>
+                    <div class="heading-detail">Pressure</div>
+                    <div class="update-detail" id="pressure">5%</div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div>
+                    <div class="heading-detail">Humidity</div>
+                    <div class="update-detail" id="humidity">5%</div>
+                </div>
+            </div>
+            <div class="detail-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div>
+                    <div class="heading-detail">Gusts</div>
+                    <div class="update-detail" id="gusts">5%</div>
+                </div>
+            </div>
+        </div>
+        <h2>Hourly</h2>
+        <div class="hourly-detail">
+            <div class="hour-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div id="update-hour"></div>
+            </div>
+            <div class="hour-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div id="update-hour"></div>
+            </div>
+            <div class="hour-box">
+                <div class="box-icon"><img src="images/cloudy.png"></div>
+                <div id="update-hour"></div>
+            </div>
+            <div class="hour-box">
+                <div id="update-hour"></div>
+            </div>
+            <div class="hour-box">
+                <div id="update-hour"></div>
+            </div>
+            <div class="hour-box">
+                <div id="update-hour"></div>
+            </div>
+            <div class="hour-box">
+                <div id="update-hour"></div>
+            </div>
+            <div class="hour-box">
+                <div id="update-hour"></div>
+            </div>
+            <div class="hour-box">
+                <div id="update-hour"></div>
+            </div>
+        </div>
+        <h2>This Week</h2>
+        <div class="week-detail">
+            <div class="week-box">
+                <div id="update-week"></div>
+            </div>
+            <div class="week-box">
+                <div id="update-week"></div>
+            </div>
+            <div class="week-box">
+                <div id="update-week"></div>
+            </div>
+            <div class="week-box">
+                <div id="update-week"></div>
+            </div>
+            <div class="week-box">
+                <div id="update-week"></div>
+            </div>
+        </div>
+        <div class="footer">
+            <p1>Created by Jayendra❤️</p1>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
